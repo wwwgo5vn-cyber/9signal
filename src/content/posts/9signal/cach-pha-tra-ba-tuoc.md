@@ -132,7 +132,7 @@ Cách pha trà bá tước ngon bắt đầu từ việc kiểm soát định l�
 </script>
 
 <div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
+<p class="xem-them-box__title">Xem thêm</p>
 <div class="xem-them-box__links">
 <div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/tra-ba-tuoc-la-gi/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Tìm hiểu trà bá tước là gì</a></div>
 <div class="xem-them-box__item">• <a href="https://traminhhoa.com/tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Khám phá trà bá tước tại Trà Minh Hòa</a></div>
