@@ -1,4 +1,10 @@
 cd /d D:\go5\source-ve-tinh
+npx wrangler login
+npm run build -- 9seed
+npx wrangler deploy dist/9seed --name throbbing-rain-33be --compatibility-date 2026-12-08 --no-autoconfig --keep-vars
+
+
+cd /d D:\go5\source-ve-tinh
 git pull 9signal main
 git add src\content\posts\9signal assets\9signal
 git commit -m "Update 9signal"
@@ -6,21 +12,21 @@ git push 9signal main
 
 
 cd /d D:\go5\source-ve-tinh
-git pull lovesomething main
-git add src\content\posts\lovesomething assets\lovesomething
-git commit -m "Update lovesomething"
-git push lovesomething main
+npm run build -- befine
+npx netlify deploy --prod --dir=dist/befine --site=ba0d5725-462e-43fd-8daf-dd2f01e588c4
 
 
 cd /d D:\go5\source-ve-tinh
-git pull thewayofspirit main
-git add src\content\posts\thewayofspirit assets\thewayofspirit
-git commit -m "Update thewayofspirit"
-git push thewayofspirit main
+git add .
+git commit -m "Update calmlife"
+git push origin main
 
 
 cd /d D:\go5\source-ve-tinh
-npx surge dist/naturespirit naturespirit.info.vn
+git pull gitlab main
+git add src\content\posts\goodfeel assets\goodfeel
+git commit -m "Update goodfeel"
+git push gitlab main
 
 
 cd /d D:\go5\source-ve-tinh
@@ -33,12 +39,28 @@ git pull origin main
 git add src\content\posts\intimatefriend assets\intimatefriend
 git commit -m "Update intimatefriend"
 git push origin main
+(cmd xong vo web deploy)
 
 
 cd /d D:\go5\source-ve-tinh
-git add .
-git commit -m "Update calmlife"
-git push origin main
+git pull lovesomething main
+git add src\content\posts\lovesomething assets\lovesomething
+git commit -m "Update lovesomething"
+git push lovesomething main
+
+
+cd /d D:\go5\source-ve-tinh
+npx surge dist/naturespirit naturespirit.info.vn
+
+
+onefinething.info.vn (làm tay)
+
+
+cd /d D:\go5\source-ve-tinh
+git pull onemorestep-gh main
+git add src\content\posts\onemorestep assets\onemorestep
+git commit -m "Update onemorestep"
+git push onemorestep-gh main
 
 
 cd /d D:\go5\source-ve-tinh
@@ -58,45 +80,25 @@ git push origin main
 
 
 cd /d D:\go5\source-ve-tinh
-git pull onemorestep-gh main
-git add src\content\posts\onemorestep assets\onemorestep
-git commit -m "Update onemorestep"
-git push onemorestep-gh main
-
-
-cd /d D:\go5\source-ve-tinh
 git add .
 git commit -m "Update sweetchoice"
 git push origin main
 
 
 cd /d D:\go5\source-ve-tinh
-git pull origin main
-git add src\content\posts\intimatefriend assets\intimatefriend
-git commit -m "Update intimatefriend"
-git push origin main
-(cmd xong vo web deploy)
+git pull thewayofspirit main
+git add src\content\posts\thewayofspirit assets\thewayofspirit
+git commit -m "Update thewayofspirit"
+git push thewayofspirit main
 
-cd /d D:\go5\source-ve-tinh
-git pull gitlab main
-git add src\content\posts\goodfeel assets\goodfeel
-git commit -m "Update goodfeel"
-git push gitlab main
-
-cd /d D:\go5\source-ve-tinh
-npx wrangler login
-npm run build -- 9seed
-npx wrangler deploy dist/9seed --name throbbing-rain-33be --compatibility-date 2026-12-08 --no-autoconfig --keep-vars
 
 cd /d D:\go5\source-ve-tinh
 npx wrangler login
 npm run build -- truereason
 npx wrangler pages deploy dist/truereason --project-name=truereason --branch=main --commit-dirty=true
 
-cd /d D:\go5\source-ve-tinh
-npm run build -- befine
-npx netlify deploy --prod --dir=dist/befine --site=ba0d5725-462e-43fd-8daf-dd2f01e588c4
 
 cd /d D:\go5\source-ve-tinh
 npm run build -- willbefine
 npx netlify deploy --prod --no-build --dir=dist/willbefine --site=83cb4d39-f685-4c8e-9d84-7bcacece8c97
+

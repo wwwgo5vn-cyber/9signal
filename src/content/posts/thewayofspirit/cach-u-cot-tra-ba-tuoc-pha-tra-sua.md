@@ -178,7 +178,7 @@ Cốt trà bá tước tốt là cốt phù hợp với công thức thành ph�
 </script>
 
 <div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
+<p class="xem-them-box__title">Xem thêm</p>
 <div class="xem-them-box__links">
 <div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn cách làm trà sữa bá tước</a></div>
 <div class="xem-them-box__item">• <a href="https://traminhhoa.com/tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Tham khảo trà bá tước tại Trà Minh Hòa</a></div>

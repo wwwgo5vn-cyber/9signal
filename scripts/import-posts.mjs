@@ -240,7 +240,7 @@ for (const file of files) {
       const [url, label] = l.split('|').map(s => s.trim())
       return `<div class="xem-them-box__item">• <a href="${url}" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">${label || url}</a></div>`
     }).join('\n')
-    appendix += `\n\n<div class="xem-them-box">\n<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>\n<div class="xem-them-box__links">\n${btns}\n</div>\n</div>`
+    appendix += `\n\n<div class="xem-them-box">\n<p class="xem-them-box__title">Xem thêm</p>\n<div class="xem-them-box__links">\n${btns}\n</div>\n</div>`
   }
 
   // Xóa dòng # Title khỏi body (tránh H1 trùng với title frontmatter)
